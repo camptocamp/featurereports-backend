@@ -1,4 +1,4 @@
-black==22.3.0
+black==26.10.1
 ipdb
 ipython
 prospector==1.3.1
